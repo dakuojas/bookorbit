@@ -101,7 +101,7 @@
       "pageSubtitle": "Controle los temas, las portadas, el diseño y cómo se presenta su biblioteca.",
       "mobileSummary": "Tema: {theme} • Acento: {accent} • Fondo: {background}",
       "themeMode": {
-        "light": "Luz",
+        "light": "Claro",
         "dark": "Oscuro",
         "system": "Sistema"
       },
@@ -272,7 +272,7 @@
         },
         "detailCoverTint": {
           "title": "Color de la portada en la ficha del libro",
-          "hint": "Difumina el color extraído de la portada detrás de la imagen y del título en la página de detalles del libro.",
+          "hint": "Difumina el color extraído de la portada detrás de la imagen y del título en la página de detalles del libro",
           "off": {
             "label": "Desactivado",
             "hint": "Fondo liso de la tarjeta"
@@ -283,7 +283,7 @@
           },
           "duotone": {
             "label": "Dos colores",
-            "hint": "Añade el color de acento de la portada cuando tiene uno bien definido."
+            "hint": "Añade el color de acento de la portada cuando tiene uno bien definido"
           }
         },
         "shadow": {
@@ -1145,9 +1145,9 @@
         "scanAdded": "{count, plural, one {+# añadido} other {+# añadido}}",
         "scanUpdated": "{count, plural, one {# actualizado} other {# actualizado}}",
         "scanMissing": "{count, plural, one {# falta} other {# falta}}",
-        "scanNoChange": "Sin cambio",
+        "scanNoChange": "sin cambios",
         "outcomeSeparator": ", ",
-        "scanOutcome": "{trigger} - {outcome}",
+        "scanOutcome": "{trigger} · {outcome}",
         "syncConfirmBody": "Esto sobrescribirá los metadatos dentro de cada archivo soportado en {name} directamente en el disco. Esto no se puede deshacer.",
         "columns": {
           "library": "Biblioteca",
@@ -1172,7 +1172,7 @@
         },
         "capability": {
           "watch": "Vigilar carpetas",
-          "schedule": "Análisis programado\n",
+          "schedule": "Análisis programado",
           "fileWrite": "Escribir a archivo",
           "fileRename": "Renombrar archivos",
           "on": "{name}: activado",
@@ -1417,7 +1417,7 @@
         "account-activity": "Actividad de la cuenta",
         "magic-links": "Enlaces mágicos",
         "oidc": "OIDC/SSO",
-        "tts": "Texto-a-Voz",
+        "tts": "Texto a Voz",
         "server-fonts": "Fuentes del servidor"
       },
       "tts": {
@@ -1532,7 +1532,7 @@
         "opds": "OPDS",
         "kobo": "Kobo",
         "koreader": "KOReader",
-        "tts": "Texto-a-Voz",
+        "tts": "Texto a Voz",
         "integrations": "Integraciones",
         "hardcover": "Hardcover",
         "admin": "administrador",
@@ -1547,8 +1547,8 @@
       "noPermission": "No tiene permiso para usar ninguna integración.",
       "tabs": {
         "hardcover": "Hardcover",
-        "readwise": "De acuerdo",
-        "storygraph": "Historial gráfico"
+        "readwise": "Readwise",
+        "storygraph": "StoryGraph"
       },
       "providerSubtitles": {
         "readwise": "Envía tus destacados a Readwise automáticamente.",
@@ -1788,7 +1788,7 @@
           "maxGenres": {
             "label": "Máximo de géneros por libro",
             "hint": "Aplicado después de exclusiones y eliminación duplicada. Dejar en blanco para ilimitado. Esto afecta a futuras recuperaciones de metadatos.",
-            "unlimited": "Ilimitado ",
+            "unlimited": "Ilimitado",
             "error": "Introduzca un número entero de 1 a {max}, o deje el campo vacío."
           },
           "storeProviderIds": {
@@ -2069,7 +2069,7 @@
         "scrolled": "Desplazado",
         "fixedLayoutSpread": "Pliegos de página con diseño fijo",
         "fixedLayoutSpreadHint": "Predeterminado para manga, cómics y EPUB basados en imágenes",
-        "bookDefault": "Reservar por defecto",
+        "bookDefault": "Por defecto del libro",
         "singlePage": "Una sola página",
         "columns": "Columnas",
         "columnsHint": "Número de columnas de texto por página",
@@ -2085,7 +2085,7 @@
         "yourFonts": "Tus fuentes",
         "fontSize": "Tamaño de fuente",
         "fontSizeHint": "Tamaño del texto base en píxeles",
-        "lineHeight": "altura de la línea",
+        "lineHeight": "Altura de la línea",
         "lineHeightHint": "Espaciado vertical entre líneas",
         "paragraphSpacing": "Espacio entre párrafos",
         "paragraphSpacingHint": "Espacio entre párrafos. El valor predeterminado del libro conserva el espaciado establecido por la editorial.",
@@ -2201,7 +2201,7 @@
         "dropFilesHere": "Suelta archivos aquí",
         "dragFontsPrefix": "Arrastre los archivos de fuentes aquí, o",
         "browse": "navegar",
-        "fileTypesHint": "TTF, OTF, WOFF, WOFF2: máximo 10 MB cada uno",
+        "fileTypesHint": "TTF, OTF, WOFF, WOFF2: máximo 50 MB cada uno",
         "yourFonts": "Tus fuentes",
         "fontsUsed": "{count} / {max} usado",
         "noFontsYet": "Aún no se han subido fuentes",
@@ -2247,8 +2247,8 @@
         "containerPath": "Ruta del contenedor",
         "containerPathHint": "Copie o mueva archivos de libros a esta carpeta y Book Dock los recogerá y procesará automáticamente. Se admiten subdirectorios.",
         "changePathPrefix": "Para cambiar esta ruta, establezca",
-        "changePathMiddle": "en tu",
-        "changePathSuffix": "archivo.",
+        "changePathMiddle": "en tu archivo",
+        "changePathSuffix": ".",
         "metadata": "Metadatos",
         "autoFetch": "Obtener metadatos automáticamente de los proveedores",
         "autoFetchHint": "Obtenga automáticamente metadatos de proveedores configurados (Google Books, iTunes, Open Library, etc.) después de agregar un archivo a Book Dock.",
@@ -2474,7 +2474,58 @@
           "noLanguage": "Sin idioma",
           "noPublisher": "Sin editorial"
         },
-        "unknownModifier": "Modificador desconocido \"{modifier}\". Se ignorará, dejando el valor sin cambios."
+        "unknownModifier": "Modificador desconocido \"{modifier}\". Se ignorará, dejando el valor sin cambios.",
+        "rulesNav": "Reglas de nombres",
+        "railFoot": "Una biblioteca que no tiene un patrón propio sigue el valor predeterminado bajo el que se encuentra.",
+        "usedBy": "Utilizado por {libraries}",
+        "followsBase": "Sigue el {base}.",
+        "copyPattern": "Copiar patrón",
+        "recipes": "Recetas",
+        "recipesTitle": "Empezar desde una receta",
+        "recipesReplace": "Reemplaza el patrón completo",
+        "recipeInUse": "En uso",
+        "insert": "Insertar",
+        "insertToolbar": "Insertar en el patrón",
+        "insertOptional": "Opcional",
+        "insertFallback": "Alternativa de respaldo",
+        "insertFolder": "Carpeta",
+        "lineHint": "Pulsa {enter} para iniciar una nueva carpeta o escribe {brace} para elegir un token. Haga clic en el icono de una carpeta para omitir esa carpeta cuando su valor no esté disponible.",
+        "downloadLineHint": "Las descargas no tienen carpetas, por lo que sólo se utiliza la última parte del patrón.",
+        "tokenSuggestions": "Tokens coincidentes",
+        "noTokenMatch": "Ningún token coincide con \"{query}\".",
+        "uploadedNameKept": "Se conserva el nombre del archivo subido",
+        "level": {
+          "folder": "Carpeta {n}",
+          "bookFolder": "Carpeta del libro",
+          "file": "Nombre de archivo",
+          "skipWhenEmpty": "Omitir {level} cuando falta su valor",
+          "skippedWhenEmpty": "Omitido cuando falta su valor. Haga clic para crear siempre esta carpeta.",
+          "alwaysCreated": "Siempre creado. Haga clic para omitir esta carpeta cuando su valor no esté disponible."
+        },
+        "result": "Resultado",
+        "previewWith": "Vista previa con",
+        "previewWithAria": "Vista previa con {title}",
+        "previewBook": {
+          "sample": "Libro de ejemplo",
+          "longTitle": "Título largo y serie",
+          "longSubtitle": "Subtítulo largo",
+          "manyAuthors": "Cinco autores",
+          "audiobook": "Audiolibro",
+          "standalone": "Ninguna serie"
+        },
+        "previewingCase": "Vista previa de: {case}",
+        "showComplete": "Mostrar completadas",
+        "previewStale": "La vista previa se pone al día una vez que se fija el patrón.",
+        "noChange": "Sin cambios",
+        "tagSkipped": "omitido",
+        "tagFallback": "alternativa de respaldo",
+        "tagBookFolder": "carpeta del libro",
+        "tagUploadedName": "nombre subido",
+        "tagShortened": "acortado a 255 bytes",
+        "tagEmptyName": "nombre vacío",
+        "levelSkipped": "Omitido porque {token} está vacío",
+        "levelEmptyName": "Nombre de carpeta vacío. Asigna a esta carpeta un nombre alternativo para que siempre tenga uno.",
+        "renameNote": "Los libros que ya están en el disco conservan sus rutas. Las bibliotecas que cambian el nombre de los archivos aplican este patrón la próxima vez que se guarden los detalles de un libro: {libraries}."
       },
       "kobo": {
         "title": "Kobo Sincronización",
@@ -2964,8 +3015,8 @@
         "copyLabelFailed": "No se pudo copiar {label}"
       },
       "tabs": {
-        "general": "generales",
-        "ebook": "libro electrónico",
+        "general": "General",
+        "ebook": "eBook",
         "pdf": "PDF",
         "comics": "Cómics",
         "audio": "Audiolibro",
@@ -2985,11 +3036,11 @@
         "subtitle": "Dónde se encuentran las versiones, qué las obtiene y qué sucede una vez que llegan.",
         "tabs": {
           "sources": "Fuentes",
-          "clients": "Descargar clientes",
+          "clients": "Clientes de descarga",
           "automation": "Automatización"
         },
         "loading": "Cargando clientes de descarga...",
-        "clients": "Descargar clientes",
+        "clients": "Clientes de descarga",
         "addClient": "Agregar cliente",
         "editClient": "Editar cliente",
         "deleteClient": "Eliminar {name}",
@@ -3503,7 +3554,7 @@
           "untested": "Nunca probado",
           "disabled": "Desactivado",
           "testedAt": "probado {time}",
-          "failedAt": "falló {time}"
+          "failedAt": "último fallo hace: {time}"
         },
         "categoryLabel": "categoría {category}",
         "priorityLabel": "prioridad {priority}",
@@ -3566,10 +3617,10 @@
         "readerAudio": "Velocidad de reproducción, intervalos de salto y temporizador de apagado.",
         "readerFonts": "Fuentes disponibles durante la lectura.",
         "readerGeneral": "Valores predeterminados compartidos por todos los modos de lectura.",
-        "notifications": "Lo que BookkOrbit te dice sobre y dónde.",
+        "notifications": "Lo que BookOrbit te dice sobre y dónde.",
         "privacy": "Estadísticas de lectura, enlaces compartidos y visibilidad de la actividad.",
         "restrictions": "Calificaciones de edad y contenido oculto para esta cuenta.",
-        "libraries": "Escanea rutas, carpetas vistas y reglas de ingerencia.",
+        "libraries": "Rutas de escaneo, carpetas supervisadas y reglas de importación.",
         "fileNaming": "Patrones de carpetas y nombres de archivo para los archivos almacenados.",
         "maintenance": "Reescaneos, duplicados, elementos huérfanos y reconstrucciones de caché.",
         "kobo": "Endpoint de sincronización, proxy de almacenamiento y mapeo de estanterías",
@@ -4344,7 +4395,7 @@
       "userId": "por ej. 1"
     },
     "columns": {
-      "when": "cuando",
+      "when": "Cuando",
       "actor": "Actor",
       "event": "Evento",
       "target": "Objetivo",
@@ -4374,7 +4425,7 @@
       "SmartScope": "Alcance Inteligente",
       "BookDockFile": "Archivo de Book Dock",
       "BookRequest": "Solicitud de libro",
-      "DownloadClient": "Descargar cliente",
+      "DownloadClient": "Cliente de descarga",
       "RequestIndexer": "Indexador",
       "Author": "Autor",
       "AppSettings": "Configuración de la aplicación",
@@ -4531,7 +4582,7 @@
   "auth": {
     "backToSignIn": "Volver para iniciar sesión",
     "themePicker": {
-      "switchToLight": "Cambiar a luz",
+      "switchToLight": "Cambiar a claro",
       "switchToDark": "Cambiar a oscuro",
       "changeRadius": "Cambiar radio de esquina",
       "changeBackground": "Cambiar fondo",
@@ -5007,9 +5058,9 @@
         "isEmpty": "está vacío",
         "isNotEmpty": "no está vacío",
         "gt": "mayor que",
-        "gte": "al menos ",
+        "gte": "al menos",
         "lt": "menos que",
-        "lte": "como máximo ",
+        "lte": "como máximo",
         "between": "entre",
         "includesAny": "incluye cualquiera de",
         "includesAll": "incluye todo de",
@@ -5159,7 +5210,7 @@
         "copyRow": "Copiar fila enfocada"
       },
       "general": {
-        "title": "generales",
+        "title": "General",
         "toggleHelp": "Alternar esta superposición de ayuda"
       }
     },
@@ -5348,7 +5399,7 @@
         "ratingLocked": "La clasificación está bloqueada",
         "rateStar": "Califica {star}",
         "listen": "Escuchar",
-        "read": "Leído",
+        "read": "Leer",
         "chooseFormat": "Elige formato",
         "audiobook": "Audiolibro",
         "primary": "Principal",
@@ -5404,8 +5455,8 @@
         "pages": "Páginas",
         "duration": "Duración",
         "edition": "Edición",
-        "abridged": "abreviado",
-        "unabridged": "íntegro",
+        "abridged": "Abreviado",
+        "unabridged": "Íntegra",
         "isbn": "ISBN",
         "fileSize": "Tamaño de archivo",
         "library": "Biblioteca",
@@ -5451,7 +5502,7 @@
         "notStarted": "no comenzado",
         "noSessionsYet": "No hay sesiones de lectura todavía. Abrir este libro en el lector registra el tiempo, el ritmo de lectura y el progreso en cada dispositivo.",
         "activitySessions": "Sesiones",
-        "activityTime": "Tiempo",
+        "activityTime": "Hora",
         "activityAverage": "Media",
         "activityProgress": "Progreso",
         "activityDayTooltip": "{day}: {minutes} min",
@@ -5899,11 +5950,11 @@
         "stats": {
           "files": "Archivos",
           "total": "Total",
-          "runtime": "Tiempo de ejecución",
+          "runtime": "Tiempo de reproducción",
           "formats": "Formatos"
         },
         "filesHeading": "Archivos",
-        "allPresent": "Todos los presentes",
+        "allPresent": "Todos presentes",
         "groupedByReader": "agrupado por lector",
         "thisFile": "Este archivo",
         "writeBackShort": "Escritura de vuelta",
@@ -5952,9 +6003,9 @@
         "fieldsWritten": "{count, plural, =0 {sin campos} one {un campo} other {# campos} many {# campos}}",
         "track": "Seguimiento {number}",
         "primary": "Principal",
-        "read": "Leído",
-        "play": "Jugar",
-        "peek": "vistazo",
+        "read": "Leer",
+        "play": "Reproducir",
+        "peek": "Vistazo",
         "download": "Descargar",
         "moreActions": "Más acciones",
         "rename": "Cambiar nombre",
@@ -6049,7 +6100,7 @@
         "writeBackHeading": "Escribir en este archivo",
         "fieldsWithValue": "{filled} de {total} campos tienen un valor",
         "lastRun": "Última ejecución {time}",
-        "neverRun": "Nunca ejecutarse",
+        "neverRun": "Nunca se ha ejecutado",
         "historyHeading": "Historial",
         "timeline": {
           "written": "Metadatos escritos en {format}",
@@ -6231,8 +6282,8 @@
           "editFinished": "Edita la fecha en la que terminaste este libro",
           "totalTime": "Tiempo total",
           "sessions": "Sesiones",
-          "avgSession": "Sesión media",
-          "activeDays": "Días activos",
+          "avgSession": "Media por sesión",
+          "activeDays": "Días de actividad",
           "activeDaysOf": "{active} de {total}",
           "pace": "Ritmo",
           "pacePerHour": "{percent}%/h",
@@ -6249,7 +6300,7 @@
           "colDay": "Día",
           "colTime": "Tiempo",
           "colLength": "Duración",
-          "colChange": "Cambiar",
+          "colChange": "Cambio",
           "colPosition": "Posición en el libro",
           "colReached": "Alcanzado",
           "colSource": "Fuente",
@@ -6573,7 +6624,7 @@
         "rate": "Califica {star} sobre 5"
       },
       "read": {
-        "play": "Jugar",
+        "play": "Reproducir",
         "read": "Leído",
         "readFormat": "Leer {format}",
         "playFormat": "Reproducir {format}",
@@ -6836,7 +6887,7 @@
       "allHaveDestination": "Todos los archivos seleccionados ya tienen el destino establecido",
       "defaultDestinationLibrary": "Biblioteca de destino predeterminada",
       "defaultDestinationFolder": "Carpeta de destino predeterminada",
-      "renamePreview": "Cambiar nombre de vista previa",
+      "renamePreview": "Vista previa del cambio de nombre",
       "moreFiles": "+{count} archivos más",
       "start": "Empezar",
       "filesFinalized": "{succeeded} de {total} archivos finalizados",
@@ -6890,13 +6941,13 @@
         "needMore": "¿Necesitas buscar proveedores o editar otros campos?"
       },
       "selection": {
-        "fileToLibrary": "{count, plural, =0 {ninguno ya en la biblioteca} one {# ya en la biblioteca} other {# ya en la biblioteca} many {# ya en la biblioteca}}",
+        "fileToLibrary": "{count, plural, =0 {Añadir a la biblioteca} one {Añadir # a la biblioteca} other {Añadir # a la biblioteca}}",
         "nSelected": "{count} seleccionados",
-        "nReadyToFile": "{count} listo para cargar"
+        "nReadyToFile": "Listos para añadir: {count}"
       },
       "empty": {
         "nothingToReview": "Nada necesita ser revisado. Cada archivo listo tiene un destino y una coincidencia segura.",
-        "nothingReadyToFile": "No hay archivos listos para archivar.",
+        "nothingReadyToFile": "No hay archivos listos para añadir.",
         "dropHint": "O suelte archivos en cualquier parte de esta página."
       },
       "selectAllOnPage": "Seleccionar todos los archivos en esta página",
@@ -6953,7 +7004,7 @@
       "rejected": "Rechazado",
       "cancelled": "Cancelado",
       "searching": "Buscando",
-      "grabbed": "Agarrado",
+      "grabbed": "Capturado",
       "downloading": "Descargando",
       "importing": "Importando",
       "needs_review": "Necesita revisión",
@@ -7063,7 +7114,7 @@
     "detail": {
       "unknownAuthor": "Autor desconocido",
       "requestedBy": "Solicitado por",
-      "requestedOn": "Solicitado en",
+      "requestedOn": "Solicitado el",
       "library": "Biblioteca",
       "series": "Serie",
       "isbn": "ISBN",
@@ -7088,7 +7139,7 @@
       "dockFileIdPlaceholder": "por ej. 42",
       "backToList": "Todas las solicitudes",
       "loading": "Cargando solicitud...",
-      "transfer": "Transferir",
+      "transfer": "Transferencia",
       "requestSection": "Solicitar",
       "decideTitle": "Aprobar o rechazar",
       "fulfilSourceLabel": "Lo que cierra esta solicitud",
@@ -7190,7 +7241,7 @@
       "singleFileNote": "Una versión puede ser un mismo libro disponible en varios formatos, un audiolibro dividido en varias partes o un archivo - todos ellos se importan como un único libro. Si una versión contiene varios libros independientes, se te preguntará cuál quieres conservar.",
       "magnet": "Enlace magnet",
       "torrentFile": "archivo .torrent",
-      "client": "Descargar cliente",
+      "client": "Cliente de descarga",
       "submit": "Enviar",
       "errors": {
         "pickOne": "Proporcionar un enlace magnet o un archivo .torrent, no ambos",
@@ -7447,7 +7498,7 @@
       }
     },
     "seed": {
-      "title": "Descargar cliente",
+      "title": "Cliente de descarga",
       "automated": "BookOrbit escogió esta versión automáticamente.",
       "loading": "Leyendo el cliente de descarga...",
       "loadFailed": "No se pudo conectar con el cliente de descargas para esta solicitud.",
@@ -7906,7 +7957,7 @@
       "displayControls": {
         "display": "Visualización",
         "coverSize": "Tamaño de la cubierta",
-        "gridGap": "Espacio de red",
+        "gridGap": "Espacio de cuadrícula",
         "pixelValue": "{value} pixels",
         "showJumpRails": "Mostrar carriles de salto",
         "columnsHint": "Utilice el panel de visibilidad de columnas en el encabezado de la tabla para mostrar u ocultar columnas.",
@@ -8090,6 +8141,7 @@
     },
     "settings": {
       "title": "Personalizar el panel",
+      "preferencesTitle": "Preferencias del panel",
       "tabs": {
         "widgets": "Widgets",
         "shelves": "Estanterías"
@@ -8126,6 +8178,11 @@
         "twoColumns": "Dos columnas",
         "twoColumnsDescription": "Mostrar dos estantes por fila."
       },
+      "shelfSync": {
+        "label": "Sincronización entre sesiones",
+        "description": "Guarda en tu cuenta el orden de las estanterías, su visibilidad, el número de filas y el diseño. Si está desactivado, la configuración de las estanterías se conserva en este navegador."
+      },
+      "saveFailed": "No se han podido guardar las preferencias de metadatos. Comprueba tu conexión e inténtalo de nuevo.",
       "libraryScope": {
         "title": "Bibliotecas de paneles",
         "description": "Selecciona qué bibliotecas aportan libros y datos de lectura a este panel.",
@@ -8206,7 +8263,7 @@
         "shuffle": "Mezclar"
       },
       "readingDna": {
-        "title": "Lectura de ADN",
+        "title": "ADN de Lectura",
         "notEnoughData": "Lee al menos 5 libros para desbloquear tu ADN de lectura",
         "basedOn": "{count, plural, =0 {Basado en ningún libro} one {Basado en # libro} other {Basado en # libros} many {Basado en # libros}}",
         "traits": {
@@ -9021,7 +9078,7 @@
         },
         "presets": {
           "never": "Nunca",
-          "hourly": "cada hora",
+          "hourly": "Cada hora",
           "every6Hours": "Cada 6 horas",
           "every12Hours": "Cada 12 horas",
           "daily": "Diariamente",
@@ -9824,7 +9881,7 @@
         "crimson": "Carmesí",
         "meadow": "Verde prado",
         "rosewood": "Palo de rosa",
-        "azure": "Azul celeste ",
+        "azure": "Azul celeste",
         "dawnlight": "Luz del amanecer",
         "ember": "Ascua",
         "aurora": "Aurora",
@@ -11489,7 +11546,70 @@
       "noDate": "Sin fecha",
       "fileCount": "{count} archivos",
       "subscribe": "Suscribir",
-      "subscribed": "Suscrito"
+      "subscribed": "Suscrito",
+      "suggestedFeedsHint": "Estas carpetas nombran un feed que aún no sigues. Suscríbete, luego escanea de nuevo para que coincida con sus archivos.",
+      "rescanHint": "Escanea de nuevo para que coincida con los archivos de las carpetas a las que acabas de suscribirte.",
+      "duplicateDiffers": "Un archivo diferente ya está vinculado a este episodio",
+      "duplicateSame": "Este episodio ya tiene este archivo",
+      "unreadableFolders": "No se han podido leer carpetas {count}.",
+      "groups": {
+        "matched": "Emparejado",
+        "ambiguous": "Necesita una decisión",
+        "unmatched": "Sin coincidencias",
+        "duplicates": "Ya adjuntado",
+        "skipped": "Omitido",
+        "suggestedFeeds": "Feeds para suscribirse a",
+        "unclaimedFolders": "Carpetas sin feed"
+      },
+      "signals": {
+        "episode_guid": "ID de episodio en las etiquetas del archivo",
+        "episode_id_suffix": "ID de BookOrbit en el nombre del archivo",
+        "enclosure_file_name": "El nombre del archivo coincide con el feed",
+        "title_and_date": "Título y fecha",
+        "title_and_duration": "Título y longitud",
+        "manual": "Tu selección"
+      },
+      "scopes": {
+        "request": "Mostrar seleccionado",
+        "folder_suffix": "Mostrar nombre de carpeta",
+        "feed_url_tag": "Dirección del feed en las etiquetas del archivo",
+        "feed_sidecar": "Feed guardada en la carpeta",
+        "title_similarity": "Título de serie similar",
+        "library": "No se identificó ninguna serie"
+      },
+      "reasons": {
+        "show_unresolved": "No se pudo identificar ninguna serie para este archivo",
+        "no_episode_candidate": "La serie coincidió, pero ningún episodio lo hizo",
+        "single_fuzzy_signal": "Solo una señal apuntaba a un episodio",
+        "multiple_candidates": "Varios episodios encajan igual de bien",
+        "empty_file": "El archivo está vacío",
+        "unsupported_format": "No es un archivo de audio compatible",
+        "symlink": "Los enlaces simbólicos no se importan",
+        "unreadable": "El archivo no pudo ser leído",
+        "outside_library_root": "El archivo se resuelve fuera de la carpeta de la biblioteca",
+        "attach_conflict": "El episodio obtuvo un archivo mientras el escaneo se estaba ejecutando",
+        "quota_exceeded": "La importación de estos archivos superaría la cuota de almacenamiento de esta biblioteca. Aumenta la cuota o importa menos archivos."
+      },
+      "sources": {
+        "feed_sidecar": "Archivo de feed guardado",
+        "metadata_json": "metadata.json",
+        "feed_url_tag": "Etiquetas de archivo"
+      },
+      "errors": {
+        "status": "Error al leer el estado de importación",
+        "start": "Error al iniciar la importación",
+        "subscribe": "Error al suscribirse a este feed",
+        "createLocalShow": "Error al crear una serie local de esta carpeta"
+      },
+      "messages": {
+        "subscribed": "Podcast añadido. Escanea de nuevo para que coincida con sus archivos.",
+        "localShowCreated": "Se ha creado la serie local. Se están importando sus episodios.",
+        "localShowUpdated": "Importando los nuevos archivos en esta carpeta."
+      },
+      "createLocalShow": "Crear serie local",
+      "addLocalEpisodes": "Añadir nuevos episodios",
+      "localShowCreated": "Creado",
+      "unclaimedFoldersHint": "Estas carpetas no tienen ningún feed asociado. Convierte una de ellas en un programa local y cada archivo de audio que contenga se convertirá en un episodio."
     }
   },
   "titles": {
@@ -11562,7 +11682,8 @@
       "account-activity": "Actividad de la cuenta",
       "magic-links": "Enlaces mágicos",
       "oidc": "OIDC/SSO",
-      "server-fonts": "Fuentes del servidor"
+      "server-fonts": "Fuentes del servidor",
+      "tts": "Texto a Voz"
     },
     "system": {
       "file-naming": "Nomenclatura de archivos",
@@ -11582,7 +11703,8 @@
     "missingResources": "Faltan recursos",
     "bookRequests": "Solicitudes",
     "bookRequestDetail": "Solicitar",
-    "bookRequestReleases": "Elige una versión"
+    "bookRequestReleases": "Elige una versión",
+    "tts": "Texto a Voz"
   },
   "tts": {
     "sleepTimer": {
@@ -11615,7 +11737,7 @@
       "voiceWithLocale": "{voice} - {locale}"
     },
     "settings": {
-      "description": "Configure su configuración de voz y reproducción TTS por defecto.",
+      "description": "Configure su configuración de voz y reproducción Texto a Voz por defecto.",
       "defaultVoice": "Voz predeterminada",
       "selectVoice": "Seleccione una voz...",
       "change": "Cambiar",
